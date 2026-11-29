@@ -1,0 +1,690 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<orders>
+  <order>
+    <id>HD20261123080300</id>
+    <table>Bàn 01</table>
+    <mode>Tại quán</mode>
+    <customer>Nguyễn An</customer>
+    <employee>admin</employee>
+    <payment>Tiền mặt</payment>
+    <discount>0</discount>
+    <tax>0</tax>
+    <total>99000</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-23T08:03:00</created_at>
+    <items>
+      <item>
+        <id>1</id>
+        <name>Cà Phê Đen</name>
+        <price>29000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>2</id>
+        <name>Bạc Xỉu Đá</name>
+        <price>35000</price>
+        <quantity>2</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261123111000</id>
+    <table>Bàn 02</table>
+    <mode>Tại quán</mode>
+    <customer>Trần Bình</customer>
+    <employee>admin</employee>
+    <payment>Chuyển khoản / VietQR</payment>
+    <discount>5000</discount>
+    <tax>22960</tax>
+    <total>309960</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-23T11:10:00</created_at>
+    <items>
+      <item>
+        <id>3</id>
+        <name>Bạc Xỉu Kem Dừa</name>
+        <price>45000</price>
+        <quantity>2</quantity>
+      </item>
+      <item>
+        <id>6</id>
+        <name>Latte Classic</name>
+        <price>49000</price>
+        <quantity>3</quantity>
+      </item>
+      <item>
+        <id>25</id>
+        <name>Tiramisu Ý</name>
+        <price>55000</price>
+        <quantity>1</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261124141700</id>
+    <table>Bàn 03</table>
+    <mode>Tại quán</mode>
+    <customer>Lê Cúc</customer>
+    <employee>admin</employee>
+    <payment>Ví điện tử</payment>
+    <discount>10000</discount>
+    <tax>17000</tax>
+    <total>187000</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-24T14:17:00</created_at>
+    <items>
+      <item>
+        <id>21</id>
+        <name>Trà Đào Cam Sả</name>
+        <price>45000</price>
+        <quantity>3</quantity>
+      </item>
+      <item>
+        <id>22</id>
+        <name>Trà Vải Hoa Hồng</name>
+        <price>45000</price>
+        <quantity>1</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261124172400</id>
+    <table>Mang đi</table>
+    <mode>Mang đi</mode>
+    <customer>Phạm Dũng</customer>
+    <employee>admin</employee>
+    <payment>Tiền mặt</payment>
+    <discount>0</discount>
+    <tax>0</tax>
+    <total>276000</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-24T17:24:00</created_at>
+    <items>
+      <item>
+        <id>8</id>
+        <name>Latte Yến Mạch</name>
+        <price>52000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>14</id>
+        <name>Cafe Bombón</name>
+        <price>49000</price>
+        <quantity>2</quantity>
+      </item>
+      <item>
+        <id>27</id>
+        <name>Brownie Socola</name>
+        <price>42000</price>
+        <quantity>3</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261125103800</id>
+    <table>Bàn 06</table>
+    <mode>Tại quán</mode>
+    <customer>Vũ Giang</customer>
+    <employee>admin</employee>
+    <payment>Ví điện tử</payment>
+    <discount>0</discount>
+    <tax>19700</tax>
+    <total>216700</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-25T10:38:00</created_at>
+    <items>
+      <item>
+        <id>24</id>
+        <name>Matcha Latte</name>
+        <price>55000</price>
+        <quantity>3</quantity>
+      </item>
+      <item>
+        <id>31</id>
+        <name>Egg Tart (Tart Trứng Hồng Kông)</name>
+        <price>32000</price>
+        <quantity>1</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261125203100</id>
+    <table>Bàn 05</table>
+    <mode>Tại quán</mode>
+    <customer>Hoàng Em</customer>
+    <employee>admin</employee>
+    <payment>Chuyển khoản / VietQR</payment>
+    <discount>3000</discount>
+    <tax>24240</tax>
+    <total>327240</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-25T20:31:00</created_at>
+    <items>
+      <item>
+        <id>11</id>
+        <name>Classic Phin Freeze</name>
+        <price>55000</price>
+        <quantity>2</quantity>
+      </item>
+      <item>
+        <id>23</id>
+        <name>Trà Sữa Trân Châu</name>
+        <price>48000</price>
+        <quantity>3</quantity>
+      </item>
+      <item>
+        <id>26</id>
+        <name>Basque Burnt Cheesecake</name>
+        <price>52000</price>
+        <quantity>1</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261126134500</id>
+    <table>Bàn 07</table>
+    <mode>Tại quán</mode>
+    <customer>Bùi Hà</customer>
+    <employee>admin</employee>
+    <payment>Tiền mặt</payment>
+    <discount>5000</discount>
+    <tax>0</tax>
+    <total>274000</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-26T13:45:00</created_at>
+    <items>
+      <item>
+        <id>4</id>
+        <name>PhinDi Hạnh Nhân</name>
+        <price>45000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>5</id>
+        <name>PhinDi Kem Sữa</name>
+        <price>45000</price>
+        <quantity>2</quantity>
+      </item>
+      <item>
+        <id>32</id>
+        <name>Mousse Chanh Dây</name>
+        <price>48000</price>
+        <quantity>3</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261126165200</id>
+    <table>Mang đi</table>
+    <mode>Mang đi</mode>
+    <customer>Dương Hạnh</customer>
+    <employee>admin</employee>
+    <payment>Chuyển khoản / VietQR</payment>
+    <discount>10000</discount>
+    <tax>21840</tax>
+    <total>294840</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-26T16:52:00</created_at>
+    <items>
+      <item>
+        <id>10</id>
+        <name>Americano Đào</name>
+        <price>49000</price>
+        <quantity>2</quantity>
+      </item>
+      <item>
+        <id>33</id>
+        <name>Panna Cotta Dâu Tây</name>
+        <price>45000</price>
+        <quantity>3</quantity>
+      </item>
+      <item>
+        <id>34</id>
+        <name>Red Velvet Cake</name>
+        <price>50000</price>
+        <quantity>1</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261127090600</id>
+    <table>Bàn 10</table>
+    <mode>Tại quán</mode>
+    <customer>Phan Linh</customer>
+    <employee>admin</employee>
+    <payment>Tiền mặt</payment>
+    <discount>3000</discount>
+    <tax>0</tax>
+    <total>239000</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-27T09:06:00</created_at>
+    <items>
+      <item>
+        <id>15</id>
+        <name>Freddo Cappuccino</name>
+        <price>52000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>28</id>
+        <name>Bánh Su Kem Vỏ Giòn</name>
+        <price>35000</price>
+        <quantity>2</quantity>
+      </item>
+      <item>
+        <id>29</id>
+        <name>Cinnamon Roll (Bánh cuộn quế)</name>
+        <price>40000</price>
+        <quantity>3</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261127195900</id>
+    <table>Bàn 09</table>
+    <mode>Tại quán</mode>
+    <customer>Võ Khánh</customer>
+    <employee>admin</employee>
+    <payment>Ví điện tử</payment>
+    <discount>0</discount>
+    <tax>20600</tax>
+    <total>226600</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-27T19:59:00</created_at>
+    <items>
+      <item>
+        <id>9</id>
+        <name>Cold Brew Sữa Tươi</name>
+        <price>49000</price>
+        <quantity>3</quantity>
+      </item>
+      <item>
+        <id>20</id>
+        <name>Bicerin Đặc Biệt</name>
+        <price>59000</price>
+        <quantity>1</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261128121300</id>
+    <table>Bàn 11</table>
+    <mode>Tại quán</mode>
+    <customer>Trương Minh</customer>
+    <employee>admin</employee>
+    <payment>Chuyển khoản / VietQR</payment>
+    <discount>0</discount>
+    <tax>25040</tax>
+    <total>338040</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-28T12:13:00</created_at>
+    <items>
+      <item>
+        <id>6</id>
+        <name>Latte Classic</name>
+        <price>49000</price>
+        <quantity>2</quantity>
+      </item>
+      <item>
+        <id>12</id>
+        <name>Caramel Phin Freeze</name>
+        <price>59000</price>
+        <quantity>3</quantity>
+      </item>
+      <item>
+        <id>30</id>
+        <name>Croissant Bơ Pháp</name>
+        <price>38000</price>
+        <quantity>1</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261128152000</id>
+    <table>Mang đi</table>
+    <mode>Mang đi</mode>
+    <customer>Mai Ngọc</customer>
+    <employee>admin</employee>
+    <payment>Ví điện tử</payment>
+    <discount>5000</discount>
+    <tax>20200</tax>
+    <total>222200</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-28T15:20:00</created_at>
+    <items>
+      <item>
+        <id>16</id>
+        <name>Bicerin</name>
+        <price>55000</price>
+        <quantity>3</quantity>
+      </item>
+      <item>
+        <id>17</id>
+        <name>Café Noisette</name>
+        <price>42000</price>
+        <quantity>1</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261129083400</id>
+    <table>Bàn 14</table>
+    <mode>Tại quán</mode>
+    <customer>Cao Quỳnh</customer>
+    <employee>admin</employee>
+    <payment>Chuyển khoản / VietQR</payment>
+    <discount>0</discount>
+    <tax>20000</tax>
+    <total>270000</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-29T08:34:00</created_at>
+    <items>
+      <item>
+        <id>2</id>
+        <name>Bạc Xỉu Đá</name>
+        <price>35000</price>
+        <quantity>2</quantity>
+      </item>
+      <item>
+        <id>3</id>
+        <name>Bạc Xỉu Kem Dừa</name>
+        <price>45000</price>
+        <quantity>3</quantity>
+      </item>
+      <item>
+        <id>21</id>
+        <name>Trà Đào Cam Sả</name>
+        <price>45000</price>
+        <quantity>1</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261129114100</id>
+    <table>Bàn 15</table>
+    <mode>Tại quán</mode>
+    <customer>Lý Tuấn</customer>
+    <employee>admin</employee>
+    <payment>Ví điện tử</payment>
+    <discount>3000</discount>
+    <tax>47100</tax>
+    <total>518100</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-29T11:41:00</created_at>
+    <items>
+      <item>
+        <id>13</id>
+        <name>Affogato</name>
+        <price>55000</price>
+        <quantity>3</quantity>
+      </item>
+      <item>
+        <id>19</id>
+        <name>Caffè Corretto</name>
+        <price>55000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>26</id>
+        <name>Basque Burnt Cheesecake</name>
+        <price>52000</price>
+        <quantity>2</quantity>
+      </item>
+      <item>
+        <id>34</id>
+        <name>Red Velvet Cake</name>
+        <price>50000</price>
+        <quantity>3</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261129135055</id>
+    <table>Bàn 01</table>
+    <mode>Tại quán</mode>
+    <customer/>
+    <employee>admin</employee>
+    <payment>Tiền mặt</payment>
+    <discount>0</discount>
+    <tax>0</tax>
+    <total>394000</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-29T13:50:55</created_at>
+    <items>
+      <item>
+        <id>1</id>
+        <name>Cà Phê Đen</name>
+        <price>29000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>2</id>
+        <name>Bạc Xỉu Đá</name>
+        <price>35000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>3</id>
+        <name>Bạc Xỉu Kem Dừa</name>
+        <price>45000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>4</id>
+        <name>PhinDi Hạnh Nhân</name>
+        <price>45000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>5</id>
+        <name>PhinDi Kem Sữa</name>
+        <price>45000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>6</id>
+        <name>Latte Classic</name>
+        <price>49000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>9</id>
+        <name>Cold Brew Sữa Tươi</name>
+        <price>49000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>15</id>
+        <name>Freddo Cappuccino</name>
+        <price>52000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>22</id>
+        <name>Trà Vải Hoa Hồng</name>
+        <price>45000</price>
+        <quantity>1</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261129141332</id>
+    <table>Bàn 15</table>
+    <mode>Tại quán</mode>
+    <customer/>
+    <employee>nhanvien1</employee>
+    <payment>Tiền mặt</payment>
+    <discount>0</discount>
+    <tax>0</tax>
+    <total>271000</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-29T14:13:32</created_at>
+    <items>
+      <item>
+        <id>3</id>
+        <name>Bạc Xỉu Kem Dừa</name>
+        <price>45000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>16</id>
+        <name>Bicerin</name>
+        <price>55000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>22</id>
+        <name>Trà Vải Hoa Hồng</name>
+        <price>45000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>27</id>
+        <name>Brownie Socola</name>
+        <price>42000</price>
+        <quantity>3</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261129182700</id>
+    <table>Bàn 13</table>
+    <mode>Tại quán</mode>
+    <customer>Ngô Phương</customer>
+    <employee>admin</employee>
+    <payment>Tiền mặt</payment>
+    <discount>10000</discount>
+    <tax>0</tax>
+    <total>296000</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-29T18:27:00</created_at>
+    <items>
+      <item>
+        <id>18</id>
+        <name>Eiskaffee</name>
+        <price>52000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>25</id>
+        <name>Tiramisu Ý</name>
+        <price>55000</price>
+        <quantity>2</quantity>
+      </item>
+      <item>
+        <id>32</id>
+        <name>Mousse Chanh Dây</name>
+        <price>48000</price>
+        <quantity>3</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261129144727</id>
+    <table>Bàn 01</table>
+    <mode>Tại quán</mode>
+    <customer>nguyen</customer>
+    <employee>nguyen</employee>
+    <payment>Chuyển khoản / VietQR</payment>
+    <discount>0</discount>
+    <tax>0</tax>
+    <total>335000</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-29T14:47:27</created_at>
+    <items>
+      <item>
+        <id>3</id>
+        <name>Bạc Xỉu Kem Dừa</name>
+        <price>45000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>6</id>
+        <name>Latte Classic</name>
+        <price>49000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>12</id>
+        <name>Caramel Phin Freeze</name>
+        <price>59000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>18</id>
+        <name>Eiskaffee</name>
+        <price>52000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>28</id>
+        <name>Bánh Su Kem Vỏ Giòn</name>
+        <price>35000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>34</id>
+        <name>Red Velvet Cake</name>
+        <price>50000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>33</id>
+        <name>Panna Cotta Dâu Tây</name>
+        <price>45000</price>
+        <quantity>1</quantity>
+      </item>
+    </items>
+  </order>
+  <order>
+    <id>HD20261129164341</id>
+    <table>Bàn 16</table>
+    <mode>Tại quán</mode>
+    <customer/>
+    <employee>Khách hàng</employee>
+    <payment>Tiền mặt</payment>
+    <discount>0</discount>
+    <tax>0</tax>
+    <total>290000</total>
+    <status>Đã thanh toán</status>
+    <created_at>2026-11-29T16:43:41</created_at>
+    <items>
+      <item>
+        <id>2</id>
+        <name>Bạc Xỉu Đá</name>
+        <price>35000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>4</id>
+        <name>PhinDi Hạnh Nhân</name>
+        <price>45000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>11</id>
+        <name>Classic Phin Freeze</name>
+        <price>55000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>16</id>
+        <name>Bicerin</name>
+        <price>55000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>18</id>
+        <name>Eiskaffee</name>
+        <price>52000</price>
+        <quantity>1</quantity>
+      </item>
+      <item>
+        <id>23</id>
+        <name>Trà Sữa Trân Châu</name>
+        <price>48000</price>
+        <quantity>1</quantity>
+      </item>
+    </items>
+  </order>
+</orders>

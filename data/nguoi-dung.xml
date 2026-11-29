@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<users>
+  <user>
+    <username>admin</username>
+    <password>123456</password>
+    <role>Quản lý</role>
+  </user>
+  <user>
+    <username>nhanvien1</username>
+    <password>nhanvien1</password>
+    <role>Nhân viên</role>
+  </user>
+  <user>
+    <username>nhanvien2</username>
+    <password>nhanvien2</password>
+    <role>Nhân viên</role>
+  </user>
+  <user>
+    <username>nguyen</username>
+    <password>$2y$10$wmLVg4SUm4GcNDKDPPZZK.IYcp7QYK9ipVEfybL7lRDP/m5ZGbZUe</password>
+    <role>Khách hàng</role>
+  </user>
+</users>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tables>
+  <table id="1">
+    <name>Bàn 01</name>
+    <zone>Sân thượng</zone>
+    <seats>2</seats>
+    <shape>round</shape>
+    <x>14</x>
+    <y>15</y>
+    <status>busy</status>
+  </table>
+  <table id="2">
+    <name>Bàn 02</name>
+    <zone>Sân thượng</zone>
+    <seats>4</seats>
+    <shape>square</shape>
+    <x>38</x>
+    <y>15</y>
+    <status>busy</status>
+  </table>
+  <table id="3">
+    <name>Bàn 03</name>
+    <zone>Sân thượng</zone>
+    <seats>2</seats>
+    <shape>round</shape>
+    <x>62</x>
+    <y>15</y>
+    <status>busy</status>
+  </table>
+  <table id="4">
+    <name>Bàn 04</name>
+    <zone>Sân thượng</zone>
+    <seats>4</seats>
+    <shape>square</shape>
+    <x>86</x>
+    <y>15</y>
+    <status>busy</status>
+  </table>
+  <table id="5">
+    <name>Bàn 05</name>
+    <zone>Sân thượng</zone>
+    <seats>4</seats>
+    <shape>square</shape>
+    <x>14</x>
+    <y>37</y>
+    <status>available</status>
+  </table>
+  <table id="6">
+    <name>Bàn 06</name>
+    <zone>Sân thượng</zone>
+    <seats>6</seats>
+    <shape>round</shape>
+    <x>38</x>
+    <y>37</y>
+    <status>available</status>
+  </table>
+  <table id="7">
+    <name>Bàn 07</name>
+    <zone>Sân thượng</zone>
+    <seats>4</seats>
+    <shape>square</shape>
+    <x>62</x>
+    <y>37</y>
+    <status>busy</status>
+  </table>
+  <table id="8">
+    <name>Bàn 08</name>
+    <zone>Sân thượng</zone>
+    <seats>2</seats>
+    <shape>round</shape>
+    <x>86</x>
+    <y>37</y>
+    <status>available</status>
+  </table>
+  <table id="9">
+    <name>Bàn 09</name>
+    <zone>Trong nhà</zone>
+    <seats>2</seats>
+    <shape>round</shape>
+    <x>9</x>
+    <y>66</y>
+    <status>available</status>
+  </table>
+  <table id="10">
+    <name>Bàn 10</name>
+    <zone>Trong nhà</zone>
+    <seats>6</seats>
+    <shape>round</shape>
+    <x>25</x>
+    <y>66</y>
+    <status>busy</status>
+  </table>
+  <table id="11">
+    <name>Bàn 11</name>
+    <zone>Trong nhà</zone>
+    <seats>4</seats>
+    <shape>square</shape>
+    <x>41</x>
+    <y>66</y>
+    <status>available</status>
+  </table>
+  <table id="12">
+    <name>Bàn 12</name>
+    <zone>Trong nhà</zone>
+    <seats>4</seats>
+    <shape>square</shape>
+    <x>57</x>
+    <y>66</y>
+    <status>available</status>
+  </table>
+  <table id="13">
+    <name>Bàn 13</name>
+    <zone>Trong nhà</zone>
+    <seats>2</seats>
+    <shape>round</shape>
+    <x>73</x>
+    <y>66</y>
+    <status>available</status>
+  </table>
+  <table id="14">
+    <name>Bàn 14</name>
+    <zone>Trong nhà</zone>
+    <seats>4</seats>
+    <shape>square</shape>
+    <x>90</x>
+    <y>66</y>
+    <status>reserved</status>
+  </table>
+  <table id="15">
+    <name>Bàn 15</name>
+    <zone>Trong nhà</zone>
+    <seats>4</seats>
+    <shape>square</shape>
+    <x>9</x>
+    <y>86</y>
+    <status>available</status>
+  </table>
+  <table id="16">
+    <name>Bàn 16</name>
+    <zone>Trong nhà</zone>
+    <seats>6</seats>
+    <shape>round</shape>
+    <x>25</x>
+    <y>86</y>
+    <status>busy</status>
+  </table>
+  <table id="17">
+    <name>Bàn 17</name>
+    <zone>Trong nhà</zone>
+    <seats>2</seats>
+    <shape>round</shape>
+    <x>41</x>
+    <y>86</y>
+    <status>reserved</status>
+  </table>
+  <table id="18">
+    <name>Bàn 18</name>
+    <zone>Trong nhà</zone>
+    <seats>4</seats>
+    <shape>square</shape>
+    <x>57</x>
+    <y>86</y>
+    <status>available</status>
+  </table>
+  <table id="19">
+    <name>Bàn 19</name>
+    <zone>Trong nhà</zone>
+    <seats>8</seats>
+    <shape>round</shape>
+    <x>73</x>
+    <y>86</y>
+    <status>available</status>
+  </table>
+  <table id="20">
+    <name>Bàn 20</name>
+    <zone>Trong nhà</zone>
+    <seats>8</seats>
+    <shape>round</shape>
+    <x>90</x>
+    <y>86</y>
+    <status>available</status>
+  </table>
+</tables>
