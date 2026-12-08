@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+  <item id="1">
+    <name>Cà Phê Đen</name>
+    <category>Cà phê</category>
+    <price>29000</price>
+    <description>Cà phê phin đậm đà, thơm nồng.</description>
+    <ingredients>Cà phê, sữa, đá</ingredients>
+    <image>Cafe/CF01 - Cà Phê Đen.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="2">
+    <name>Bạc Xỉu Đá</name>
+    <category>Cà phê</category>
+    <price>35000</price>
+    <description>Cà phê sữa dịu nhẹ, dùng cùng đá mát lạnh.</description>
+    <ingredients>Cà phê, sữa, đá</ingredients>
+    <image>Cafe/CF02 - Bạc Xỉu Đá.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="3">
+    <name>Bạc Xỉu Kem Dừa</name>
+    <category>Cà phê</category>
+    <price>45000</price>
+    <description>Bạc xỉu béo thơm với lớp kem dừa.</description>
+    <ingredients>Cà phê, sữa, đá</ingredients>
+    <image>Cafe/CF03 - Bạc Xỉu Kem Dừa.jpg</image>
+    <available>false</available>
+    <status>sold_out</status>
+  </item>
+  <item id="4">
+    <name>PhinDi Hạnh Nhân</name>
+    <category>Cà phê</category>
+    <price>45000</price>
+    <description>Cà phê phin kết hợp vị hạnh nhân bùi thơm.</description>
+    <ingredients>Cà phê phin, sữa, hạnh nhân, đường</ingredients>
+    <image>Cafe/CF04 - PhinDi Hạnh Nhân.jpg</image>
+    <available>true</available>
+    <status>seasonal</status>
+  </item>
+  <item id="5">
+    <name>PhinDi Kem Sữa</name>
+    <category>Cà phê</category>
+    <price>45000</price>
+    <description>Cà phê phin cùng lớp kem sữa mềm mịn.</description>
+    <ingredients>Cà phê espresso, sữa tươi hoặc kem sữa, đường</ingredients>
+    <image>Cafe/CF05- PhinDi Kem Sữa.jpg</image>
+    <available>false</available>
+    <status>sold_out</status>
+  </item>
+  <item id="6">
+    <name>Latte Classic</name>
+    <category>Cà phê</category>
+    <price>49000</price>
+    <description>Espresso cân bằng với sữa nóng mịn màng.</description>
+    <ingredients>Cà phê espresso, sữa tươi hoặc kem sữa, đường</ingredients>
+    <image>Cafe/CF06 - Latte Classic.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="7">
+    <name>Mocha</name>
+    <category>Cà phê</category>
+    <price>49000</price>
+    <description>Espresso, sữa tươi và chocolate hài hòa.</description>
+    <ingredients>Espresso, sữa tươi, chocolate, kem</ingredients>
+    <image>Cafe/CF07 - Mocha.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="8">
+    <name>Latte Yến Mạch</name>
+    <category>Cà phê</category>
+    <price>52000</price>
+    <description>Latte êm dịu với sữa yến mạch.</description>
+    <ingredients>Espresso, sữa yến mạch</ingredients>
+    <image>Cafe/CF08 - Latte Yến Mạch.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="9">
+    <name>Cold Brew Sữa Tươi</name>
+    <category>Cà phê</category>
+    <price>49000</price>
+    <description>Cà phê ủ lạnh thanh mát cùng sữa tươi.</description>
+    <ingredients>Cà phê, sữa, đá</ingredients>
+    <image>Cafe/CF09 - Cold Brew Sữa Tươi.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="10">
+    <name>Americano Đào</name>
+    <category>Cà phê</category>
+    <price>49000</price>
+    <description>Americano thanh nhẹ với hương đào tươi mát.</description>
+    <ingredients>Đào, trà đen hoặc cà phê, cam, sả, đường, đá</ingredients>
+    <image>Cafe/CF10- Americano Đào.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="11">
+    <name>Classic Phin Freeze</name>
+    <category>Đá xay</category>
+    <price>55000</price>
+    <description>Cà phê đá xay mát lạnh, đậm vị phin.</description>
+    <ingredients>Cà phê, sữa, kem, đá xay</ingredients>
+    <image>Cafe/CF11 - Classic Phin Freeze.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="12">
+    <name>Caramel Phin Freeze</name>
+    <category>Đá xay</category>
+    <price>59000</price>
+    <description>Đá xay cà phê phin với caramel ngọt thơm.</description>
+    <ingredients>Cà phê, sữa, kem, đá xay</ingredients>
+    <image>Cafe/CF12 – Caramel Phin Freeze.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="13">
+    <name>Affogato</name>
+    <category>Món đặc biệt</category>
+    <price>55000</price>
+    <description>Kem vani mát lạnh rưới espresso nóng.</description>
+    <ingredients>Cà phê espresso, sữa, kem hoặc chocolate</ingredients>
+    <image>Cafe/CF13 - Affogato.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="14">
+    <name>Cafe Bombón</name>
+    <category>Cà phê</category>
+    <price>49000</price>
+    <description>Espresso đậm đà kết hợp sữa đặc ngọt béo.</description>
+    <ingredients>Cà phê espresso, sữa tươi hoặc kem sữa, đường</ingredients>
+    <image>Cafe/CF14 - Cafe Bombón.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="15">
+    <name>Freddo Cappuccino</name>
+    <category>Cà phê</category>
+    <price>52000</price>
+    <description>Cappuccino lạnh với lớp bọt sữa mịn.</description>
+    <ingredients>Cà phê, sữa, đá</ingredients>
+    <image>Cafe/CF15 - Freddo Cappuccino.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="16">
+    <name>Bicerin</name>
+    <category>Món đặc biệt</category>
+    <price>55000</price>
+    <description>Cà phê espresso, chocolate và kem sữa nhiều tầng.</description>
+    <ingredients>Cà phê espresso, sữa, kem hoặc chocolate</ingredients>
+    <image>Cafe/CF16 - Bicerin.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="17">
+    <name>Café Noisette</name>
+    <category>Cà phê</category>
+    <price>42000</price>
+    <description>Espresso thêm một chút sữa nóng.</description>
+    <ingredients>Cà phê, sữa, đá</ingredients>
+    <image>Cafe/CF17 - Café Noisette.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="18">
+    <name>Eiskaffee</name>
+    <category>Cà phê</category>
+    <price>52000</price>
+    <description>Cà phê đá kiểu Đức với kem vani mát lạnh.</description>
+    <ingredients>Cà phê, sữa, đá</ingredients>
+    <image>Cafe/CF18 - Eiskaffee.jpg</image>
+    <available>true</available>
+    <status>seasonal</status>
+  </item>
+  <item id="19">
+    <name>Caffè Corretto</name>
+    <category>Món đặc biệt</category>
+    <price>55000</price>
+    <description>Espresso đậm vị với hương thơm đặc trưng.</description>
+    <ingredients>Cà phê espresso, sữa, kem hoặc chocolate</ingredients>
+    <image>Cafe/CF19 - Caffè Corretto.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="20">
+    <name>Bicerin Đặc Biệt</name>
+    <category>Món đặc biệt</category>
+    <price>59000</price>
+    <description>Phiên bản Bicerin nhiều lớp với chocolate đậm vị.</description>
+    <ingredients>Cà phê espresso, sữa, kem hoặc chocolate</ingredients>
+    <image>Cafe/CF16 - Bicerin.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="21">
+    <name>Trà Đào Cam Sả</name>
+    <category>Trà</category>
+    <price>45000</price>
+    <description>Trà đen thanh mát kết hợp đào thơm và hương cam sả.</description>
+    <ingredients>Đào, trà đen hoặc cà phê, cam, sả, đường, đá</ingredients>
+    <image>Cafe/CF10- Americano Đào.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="22">
+    <name>Trà Vải Hoa Hồng</name>
+    <category>Trà</category>
+    <price>45000</price>
+    <description>Vị vải ngọt dịu hòa quyện cùng hương hoa hồng tinh tế.</description>
+    <ingredients>Trà, vải, hoa hồng, đường, đá</ingredients>
+    <image>Cafe/CF09 - Cold Brew Sữa Tươi.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="23">
+    <name>Trà Sữa Trân Châu</name>
+    <category>Trà</category>
+    <price>48000</price>
+    <description>Trà sữa béo ngậy kèm trân châu đen dai giòn.</description>
+    <ingredients>Trà, đường, đá</ingredients>
+    <image>Cafe/CF02 - Bạc Xỉu Đá.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="24">
+    <name>Matcha Latte</name>
+    <category>Trà</category>
+    <price>55000</price>
+    <description>Trà xanh Nhật Bản thơm dịu cùng sữa tươi thanh béo.</description>
+    <ingredients>Bột matcha, sữa tươi, đường, đá</ingredients>
+    <image>Cafe/CF08 - Latte Yến Mạch.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="25">
+    <name>Tiramisu Ý</name>
+    <category>Bánh ngọt</category>
+    <price>55000</price>
+    <description>Lớp bánh mềm đẫm cà phê và kem phô mai mascarpone.</description>
+    <ingredients>Bánh ladyfinger, cà phê, mascarpone, trứng, cacao</ingredients>
+    <image>Món Tráng Miệng/Món Tráng Miệng/Tiramisu.jpg</image>
+    <available>true</available>
+    <status>seasonal</status>
+  </item>
+  <item id="26">
+    <name>Basque Burnt Cheesecake</name>
+    <category>Bánh ngọt</category>
+    <price>52000</price>
+    <description>Bánh phô mai nướng cháy xém bề mặt, bên trong béo ngậy tan chảy.</description>
+    <ingredients>Phô mai, kem tươi, trứng, đường, bột mì</ingredients>
+    <image>Món Tráng Miệng/Món Tráng Miệng/Basque Burnt Cheesecake.jpg</image>
+    <available>false</available>
+    <status>hidden</status>
+  </item>
+  <item id="27">
+    <name>Brownie Socola</name>
+    <category>Bánh ngọt</category>
+    <price>42000</price>
+    <description>Bánh socola đậm vị, kết cấu mềm dẻo cùng hạt giòn.</description>
+    <ingredients>Socola đen, bơ, trứng, đường, bột mì</ingredients>
+    <image>Món Tráng Miệng/Món Tráng Miệng/Brownie Socola.jpg</image>
+    <available>false</available>
+    <status>hidden</status>
+  </item>
+  <item id="28">
+    <name>Bánh Su Kem Vỏ Giòn</name>
+    <category>Bánh ngọt</category>
+    <price>35000</price>
+    <description>Choux au Craquelin vỏ giòn tan, nhân kem béo ngậy.</description>
+    <ingredients>Bột mì, trứng, bơ, sữa, kem tươi</ingredients>
+    <image>Món Tráng Miệng/Món Tráng Miệng/Bánh Su Kem Vỏ Giòn (Choux au Craquelin).jpg</image>
+    <available>false</available>
+    <status>sold_out</status>
+  </item>
+  <item id="29">
+    <name>Cinnamon Roll (Bánh cuộn quế)</name>
+    <category>Bánh ngọt</category>
+    <price>40000</price>
+    <description>Bánh mì cuộn quế thơm ngậy với lớp kem phô mai phủ trên.</description>
+    <ingredients>Bột mì, quế, bơ, đường, kem phô mai</ingredients>
+    <image>Món Tráng Miệng/Món Tráng Miệng/Cinnamon Roll (Bánh cuộn quế).jpg</image>
+    <available>true</available>
+    <status>seasonal</status>
+  </item>
+  <item id="30">
+    <name>Croissant Bơ Pháp</name>
+    <category>Bánh ngọt</category>
+    <price>38000</price>
+    <description>Bánh sừng bò ngàn lớp thơm lừng bơ Pháp cao cấp.</description>
+    <ingredients>Bột mì, bơ Pháp, men, trứng, sữa</ingredients>
+    <image>Món Tráng Miệng/Món Tráng Miệng/Croissant &amp; Pain au Chocolat.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="31">
+    <name>Egg Tart (Tart Trứng Hồng Kông)</name>
+    <category>Bánh ngọt</category>
+    <price>32000</price>
+    <description>Vỏ ngàn lớp giòn rụm cùng nhân trứng sữa mịn màng béo ngậy.</description>
+    <ingredients>Bột bánh, trứng, sữa, kem, đường</ingredients>
+    <image>Món Tráng Miệng/Món Tráng Miệng/Egg Tart (Bánh tart trứng).jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="32">
+    <name>Mousse Chanh Dây</name>
+    <category>Bánh ngọt</category>
+    <price>48000</price>
+    <description>Mousse mềm mịn chua ngọt tươi mát từ chanh dây Đà Lạt.</description>
+    <ingredients>Chanh dây, kem tươi, sữa đặc, đường, gelatin</ingredients>
+    <image>Món Tráng Miệng/Món Tráng Miệng/Mousse Chanh Dây (Passion Fruit Mousse).jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="33">
+    <name>Panna Cotta Dâu Tây</name>
+    <category>Bánh ngọt</category>
+    <price>45000</price>
+    <description>Kem sữa nấu phong cách Ý sốt dâu tây tươi chua ngọt.</description>
+    <ingredients>Kem tươi, sữa, đường, gelatin, dâu tây</ingredients>
+    <image>Món Tráng Miệng/Món Tráng Miệng/Panna Cotta Dâu Tây.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+  <item id="34">
+    <name>Red Velvet Cake</name>
+    <category>Bánh ngọt</category>
+    <price>50000</price>
+    <description>Bánh nhung đỏ quyến rũ xen kẽ lớp kem phô mai béo ngọt thanh tao.</description>
+    <ingredients>Bột mì, cacao, màu đỏ, trứng, kem phô mai</ingredients>
+    <image>Món Tráng Miệng/Món Tráng Miệng/Red Velvet Cake.jpg</image>
+    <available>true</available>
+    <status>available</status>
+  </item>
+</menu>

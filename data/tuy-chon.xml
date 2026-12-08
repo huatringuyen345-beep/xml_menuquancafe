@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  TÙY CHỌN KHI GỌI MÓN (lưu bằng XML)
+  - type: single = chọn 1 lựa chọn, multiple = chọn nhiều.
+  - required: true = bắt buộc chọn (không chọn thì dùng lựa chọn có default=true).
+  - applies_to: danh mục món được áp dụng, cách nhau bằng dấu phẩy. "Combo" là các combo. Để trống = áp dụng cho mọi món.
+  - price: tiền cộng thêm (₫) cho mỗi ly/phần. 0 = không tính thêm.
+  Sửa giá hoặc thêm topping, đồ ăn kèm ngay trong file này; không cần sửa code.
+-->
+<options>
+  <group id="nhiet-do">
+    <name>Nóng hoặc đá</name>
+    <type>single</type>
+    <required>true</required>
+    <applies_to>Cà phê, Trà, Món đặc biệt, Combo</applies_to>
+    <option id="nong"><name>Nóng</name><price>0</price></option>
+    <option id="da"><name>Đá</name><price>0</price><default>true</default></option>
+    <option id="it-da"><name>Ít đá</name><price>0</price></option>
+  </group>
+  <group id="duong">
+    <name>Đường</name>
+    <type>single</type>
+    <required>true</required>
+    <applies_to>Cà phê, Trà, Đá xay, Món đặc biệt, Combo</applies_to>
+    <option id="khong-duong"><name>Không đường</name><price>0</price></option>
+    <option id="it-duong"><name>Ít đường</name><price>0</price></option>
+    <option id="binh-thuong"><name>Bình thường</name><price>0</price><default>true</default></option>
+    <option id="them-duong"><name>Thêm đường</name><price>0</price></option>
+  </group>
+  <group id="topping">
+    <name>Topping</name>
+    <type>multiple</type>
+    <required>false</required>
+    <applies_to>Cà phê, Trà, Đá xay, Món đặc biệt</applies_to>
+    <option id="tran-chau-den"><name>Trân châu đen</name><price>8000</price></option>
+    <option id="thach-dua"><name>Thạch dừa</name><price>7000</price></option>
+    <option id="kem-cheese"><name>Kem cheese</name><price>12000</price></option>
+    <option id="kem-tuoi"><name>Kem tươi</name><price>8000</price></option>
+    <option id="shot-espresso"><name>Thêm shot espresso</name><price>10000</price></option>
+  </group>
+  <group id="do-an-kem">
+    <name>Đồ ăn kèm</name>
+    <type>multiple</type>
+    <required>false</required>
+    <applies_to></applies_to>
+    <option id="banh-quy-bo"><name>Bánh quy bơ</name><price>12000</price></option>
+    <option id="banh-flan"><name>Bánh flan caramel</name><price>15000</price></option>
+    <option id="hat-dieu"><name>Hạt điều rang muối</name><price>15000</price></option>
+    <option id="trai-cay"><name>Trái cây theo mùa</name><price>20000</price></option>
+  </group>
+</options>

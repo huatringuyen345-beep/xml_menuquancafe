@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  COMBO (lưu bằng XML)
+  - Mỗi combo gồm nhiều món trong thực đơn (menu_id là mã món trong thuc-don.xml) và một giá trọn gói.
+  - status: available = đang bán, hidden = ẩn. Combo tự tạm hết khi có món thành phần tạm hết hoặc bị ẩn.
+  - image: để trống thì dùng ảnh của món đầu tiên trong combo.
+-->
+<combos>
+  <combo id="1">
+    <name>Combo Sáng Nhẹ</name>
+    <description>Bạc xỉu đá và croissant bơ Pháp nướng giòn cho buổi sáng.</description>
+    <price>65000</price>
+    <image/>
+    <status>available</status>
+    <items>
+      <item menu_id="2" quantity="1"/>
+      <item menu_id="30" quantity="1"/>
+    </items>
+  </combo>
+  <combo id="2">
+    <name>Combo Latte và Tart</name>
+    <description>Latte classic đi cùng egg tart nóng.</description>
+    <price>72000</price>
+    <image/>
+    <status>available</status>
+    <items>
+      <item menu_id="6" quantity="1"/>
+      <item menu_id="31" quantity="1"/>
+    </items>
+  </combo>
+  <combo id="3">
+    <name>Combo Đôi Bạn</name>
+    <description>Cà phê đen, bạc xỉu đá và một phần red velvet để chia nhau.</description>
+    <price>99000</price>
+    <image/>
+    <status>available</status>
+    <items>
+      <item menu_id="1" quantity="1"/>
+      <item menu_id="2" quantity="1"/>
+      <item menu_id="34" quantity="1"/>
+    </items>
+  </combo>
+  <combo id="4">
+    <name>Combo Trà Chiều</name>
+    <description>Hai ly trà trái cây và một panna cotta dâu tây.</description>
+    <price>119000</price>
+    <image/>
+    <status>available</status>
+    <items>
+      <item menu_id="21" quantity="1"/>
+      <item menu_id="22" quantity="1"/>
+      <item menu_id="33" quantity="1"/>
+    </items>
+  </combo>
+  <combo id="5">
+    <name>Combo Matcha Ngọt Ngào</name>
+    <description>Matcha latte và mousse chanh dây thanh mát.</description>
+    <price>92000</price>
+    <image/>
+    <status>available</status>
+    <items>
+      <item menu_id="24" quantity="1"/>
+      <item menu_id="32" quantity="1"/>
+    </items>
+  </combo>
+</combos>
